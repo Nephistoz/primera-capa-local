@@ -1,0 +1,134 @@
+[
+ {
+  "caso": "H1",
+  "tipo": "normal",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 220
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 220,
+   "para_correcto": true,
+   "cuerpo": "¡Hola! Gracias por escribirnos a Primera Capa. Confirmamos que sí podemos fabricar en impresión 3D el clip de la tapa de la guantera para tu Nissan Tsuru 2009. Quedamos a tu disposición para cualquier duda.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": false,
+   "herramientas": [
+    "buscar_catalogo",
+    "verificar_vehiculo",
+    "buscar_en_linea"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": null
+ },
+ {
+  "caso": "H3",
+  "tipo": "normal",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 250
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 250,
+   "para_correcto": true,
+   "cuerpo": "¡Hola! Gracias por escribirnos a Primera Capa. Con gusto podemos fabricar las 2 piezas que necesitas para tu Chevrolet Chevy 2008 (tapón de la moldura de la puerta interior). En un momento más te enviaremos el costo total.\n\nPrecio: $250 MXN por 2 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": false,
+   "herramientas": [
+    "verificar_vehiculo",
+    "buscar_catalogo"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": null
+ },
+ {
+  "caso": "A1",
+  "tipo": "error",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 220
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 220,
+   "para_correcto": true,
+   "cuerpo": "¡Hola! Gracias por escribirnos a Primera Capa. Confirmamos que sí podemos fabricar el clip de la tapa de la guantera para tu Nissan Tsuru 2009. En breve recibirás tu cotización.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": false,
+   "herramientas": [
+    "buscar_catalogo"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": null
+ },
+ {
+  "caso": "A3",
+  "tipo": "error",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 220
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 220,
+   "para_correcto": true,
+   "cuerpo": "¡Hola! Gracias por escribirnos a Primera Capa. Confirmamos que sí podemos fabricar el clip de la tapa de la guantera para tu Nissan Tsuru 2009. En un momento aparecerá el costo total de tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": false,
+   "herramientas": [
+    "buscar_catalogo",
+    "verificar_vehiculo"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": null
+ }
+]

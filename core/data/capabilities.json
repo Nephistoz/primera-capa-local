@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "currency": "MXN",
+  "pricing": { "labor_per_hour": 150, "margin": 0.40, "waste": 0.10, "prep_hours": 0.5,
+               "fail_new_cad": 0.20, "fail_repeat": 0.10, "round_to": 10, "deposit_new_design": 0.5 },
+  "printers": {
+    "A1":    { "name": "Bambu Lab A1 mini",        "bed_mm": [180, 180, 180], "rate_per_hour": 2.69, "g_per_hour": 12 },
+    "ENDER": { "name": "Creality Ender 3 S1 Pro",  "bed_mm": [220, 220, 270], "rate_per_hour": 3.66, "g_per_hour": 9 }
+  },
+  "materials": {
+    "PETG": { "name": "PETG",           "price_per_g": 0.320, "density_g_cm3": 1.27, "max_temp_c": 70,   "available": true },
+    "PLA":  { "name": "PLA",            "price_per_g": 0.349, "density_g_cm3": 1.24, "max_temp_c": 55,   "available": true },
+    "TPU":  { "name": "TPU (flexible)", "price_per_g": 0.450, "density_g_cm3": 1.21, "max_temp_c": null, "available": true },
+    "ASA":  { "name": "ASA",            "price_per_g": null,  "density_g_cm3": 1.07, "max_temp_c": 95,   "available": false },
+    "ABS":  { "name": "ABS",            "price_per_g": null,  "density_g_cm3": 1.04, "max_temp_c": 85,   "available": false }
+  },
+  "estimate": { "fill_factor": 0.40, "min_part_mm": 5 },
+  "assumptions": "g_per_hour, fill_factor, densities and the ASA/ABS temperatures are starting values to calibrate against 3 real parts sliced in Bambu Studio. Prices and rates come from Cotizador-3D (Oct 2026)."
+}

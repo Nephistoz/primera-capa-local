@@ -1,0 +1,12 @@
+[
+  { "id": "clip_nuevo", "qty": 1, "pricing_overrides": null, "costo": 355.635, "precio": 600,
+    "est": { "material": "PETG", "impresora": "A1", "gramos": 15, "horas": 1.2, "cad": 1.5, "post": 0.3, "envio": 0 } },
+  { "id": "clip_repeticion", "qty": 1, "pricing_overrides": null, "costo": 129.4533, "precio": 220,
+    "est": { "material": "PETG", "impresora": "A1", "gramos": 15, "horas": 1.2, "cad": 0, "post": 0.3, "envio": 0 } },
+  { "id": "clip_repeticion_x2", "qty": 2, "pricing_overrides": null, "costo": 183.9067, "precio": 310,
+    "est": { "material": "PETG", "impresora": "A1", "gramos": 15, "horas": 1.2, "cad": 0, "post": 0.3, "envio": 0 } },
+  { "id": "clip_nuevo_regla_anterior", "qty": 1, "pricing_overrides": { "labor_per_hour": 100, "margin": 0.20 }, "costo": 240.635, "precio": 310,
+    "est": { "material": "PETG", "impresora": "A1", "gramos": 15, "horas": 1.2, "cad": 1.5, "post": 0.3, "envio": 0 } },
+  { "id": "clip_repeticion_regla_anterior", "qty": 1, "pricing_overrides": { "labor_per_hour": 100, "margin": 0.20 }, "costo": 89.4533, "precio": 120,
+    "est": { "material": "PETG", "impresora": "A1", "gramos": 15, "horas": 1.2, "cad": 0, "post": 0.3, "envio": 0 } }
+]

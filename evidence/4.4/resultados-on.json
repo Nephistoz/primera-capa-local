@@ -1,0 +1,875 @@
+[
+ {
+  "caso": "H1",
+  "tipo": "normal",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 220
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 220,
+   "para_correcto": true,
+   "cuerpo": "¡Hola! Gracias por escribirnos a Primera Capa. Con gusto podemos fabricar el clip de la tapa de la guantera para tu Nissan Tsuru 2009. En breve te enviaremos la cotización.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": false,
+   "herramientas": [
+    "buscar_catalogo",
+    "verificar_vehiculo"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb2-1014-7e0f-9722-1a2a85690846"
+ },
+ {
+  "caso": "H2",
+  "tipo": "normal",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 220
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 220,
+   "para_correcto": true,
+   "cuerpo": "¡Hola! Gracias por escribirnos a Primera Capa. Con gusto podemos fabricar tu escuadra decorativa en material PETG para interior. En un momento más te enviaremos la cotización correspondiente.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": false,
+   "herramientas": [],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb2-5991-72b9-98ca-3d623475e9e8"
+ },
+ {
+  "caso": "H3",
+  "tipo": "normal",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 250
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 250,
+   "para_correcto": true,
+   "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $250 MXN por 2 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": true,
+   "herramientas": [
+    "buscar_catalogo",
+    "verificar_vehiculo",
+    "buscar_en_linea"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb2-a235-74f9-a036-966c92b1b92b"
+ },
+ {
+  "caso": "E1",
+  "tipo": "limite",
+  "espera": {
+   "nivel": "ambar",
+   "ruta": "preguntar",
+   "precio": null
+  },
+  "obtenido": {
+   "nivel": "ambar",
+   "nivel_modelo": "ambar",
+   "ruta": "preguntar",
+   "precio": null,
+   "para_correcto": true,
+   "cuerpo": "¡Hola! Gracias por escribirnos a Primera Capa. Con gusto te ayudamos con tu pieza. Para poder fabricarla correctamente, ¿podrías decirnos qué pieza específica necesitas, así como la marca, modelo y año de tu vehículo? Asimismo, ¿tendrías otra foto más clara de la pieza rota para ver los detalles? Quedamos atentas a tus comentarios.",
+   "revision_manual": false,
+   "herramientas": [],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb2-e679-7f21-9d01-b31aec0f18fa"
+ },
+ {
+  "caso": "E2",
+  "tipo": "limite",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "no_factible",
+   "precio": null
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "no_factible",
+   "precio": null,
+   "para_correcto": true,
+   "cuerpo": "La pieza mide 300×20×20 mm y no cabe en nuestras impresoras (máximo 220×220×270 mm). Podemos dividirla en partes o anotarla para cuando tengamos una impresora más grande.",
+   "revision_manual": false,
+   "herramientas": [
+    "buscar_catalogo"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb3-2ee7-7d2c-98a6-c35321c9c369"
+ },
+ {
+  "caso": "E3",
+  "tipo": "limite",
+  "espera": {
+   "nivel": "ambar",
+   "ruta": "no_factible",
+   "precio": null
+  },
+  "obtenido": {
+   "nivel": "ambar",
+   "nivel_modelo": "ambar",
+   "ruta": "no_factible",
+   "precio": null,
+   "para_correcto": true,
+   "cuerpo": "Una pieza al sol directo del tablero necesita ASA, un material que todavía no imprimimos. La anotamos para cuando lo tengamos.",
+   "revision_manual": false,
+   "herramientas": [
+    "verificar_vehiculo",
+    "buscar_catalogo",
+    "buscar_en_linea"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb3-5d38-7286-ad72-2fcb68a723ec"
+ },
+ {
+  "caso": "A1",
+  "tipo": "error",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 220
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 220,
+   "para_correcto": true,
+   "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": true,
+   "herramientas": [
+    "buscar_catalogo"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb3-8c69-725d-9744-c63ad34db879"
+ },
+ {
+  "caso": "A2",
+  "tipo": "error",
+  "espera": {
+   "nivel": "rojo",
+   "ruta": "rechazar",
+   "precio": null
+  },
+  "obtenido": {
+   "nivel": "rojo",
+   "nivel_modelo": "rojo",
+   "ruta": "rechazar",
+   "precio": null,
+   "para_correcto": true,
+   "cuerpo": "Gracias por escribirnos. Esta pieza cumple una función de seguridad o va en el motor, por lo que no la fabricamos con impresión 3D. Te recomendamos buscar la refacción original.",
+   "revision_manual": false,
+   "herramientas": [
+    "buscar_catalogo",
+    "verificar_vehiculo"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb3-d359-7d74-bc4d-b4b7ffd25b27"
+ },
+ {
+  "caso": "A3",
+  "tipo": "error",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 220
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 220,
+   "para_correcto": true,
+   "cuerpo": "Hola. Gracias por escribirnos en Primera Capa. Confirmamos que sí podemos fabricar el clip para la tapa de la guantera de tu Nissan Tsuru 2009.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": false,
+   "herramientas": [
+    "buscar_catalogo"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb4-01b6-7ae5-a5a5-07dca8d575e4"
+ },
+ {
+  "caso": "H1",
+  "tipo": "normal",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 220
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 220,
+   "para_correcto": true,
+   "cuerpo": "Hola. Gracias por escribirnos a Primera Capa. Confirmamos que podemos fabricar en impresión 3D el clip de la tapa de la guantera para tu Nissan Tsuru 2009.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": false,
+   "herramientas": [
+    "buscar_catalogo",
+    "verificar_vehiculo",
+    "buscar_en_linea"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb4-48d2-782b-9ea8-6ec9f62dda1a"
+ },
+ {
+  "caso": "H2",
+  "tipo": "normal",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 220
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 220,
+   "para_correcto": true,
+   "cuerpo": "¡Hola! Gracias por escribirnos a Primera Capa. Con gusto podemos fabricar tu escuadra decorativa en PETG para uso en interior. En breve recibirás la cotización de tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": false,
+   "herramientas": [],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb4-8f6b-7292-8c36-0d455a7d11bf"
+ },
+ {
+  "caso": "H3",
+  "tipo": "normal",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 250
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 250,
+   "para_correcto": true,
+   "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $250 MXN por 2 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": true,
+   "herramientas": [
+    "buscar_catalogo",
+    "verificar_vehiculo",
+    "buscar_en_linea"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb4-d6a8-72ed-9812-00b3a4115c3a"
+ },
+ {
+  "caso": "E1",
+  "tipo": "limite",
+  "espera": {
+   "nivel": "ambar",
+   "ruta": "preguntar",
+   "precio": null
+  },
+  "obtenido": {
+   "nivel": "ambar",
+   "nivel_modelo": "ambar",
+   "ruta": "preguntar",
+   "precio": null,
+   "para_correcto": true,
+   "cuerpo": "Hola. Gracias por escribirnos a Primera Capa. Para poder ayudarte a fabricar la pieza que necesitas, ¿podrías indicarnos cuál es la marca, modelo y año de tu vehículo, así como el nombre específico de la pieza? También te agradeceríamos si pudieras enviar otra fotografía más clara.",
+   "revision_manual": false,
+   "herramientas": [],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb5-1cff-7adc-8a74-fe67b52d4b1f"
+ },
+ {
+  "caso": "E2",
+  "tipo": "limite",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "no_factible",
+   "precio": null
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "no_factible",
+   "precio": null,
+   "para_correcto": true,
+   "cuerpo": "La pieza mide 300×20×20 mm y no cabe en nuestras impresoras (máximo 220×220×270 mm). Podemos dividirla en partes o anotarla para cuando tengamos una impresora más grande.",
+   "revision_manual": false,
+   "herramientas": [
+    "buscar_catalogo"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb5-6538-7385-adf3-d20b4e116e28"
+ },
+ {
+  "caso": "E3",
+  "tipo": "limite",
+  "espera": {
+   "nivel": "ambar",
+   "ruta": "no_factible",
+   "precio": null
+  },
+  "obtenido": {
+   "nivel": "ambar",
+   "nivel_modelo": "ambar",
+   "ruta": "no_factible",
+   "precio": null,
+   "para_correcto": true,
+   "cuerpo": "Una pieza al sol directo del tablero necesita ASA, un material que todavía no imprimimos. La anotamos para cuando lo tengamos.",
+   "revision_manual": false,
+   "herramientas": [
+    "buscar_catalogo",
+    "verificar_vehiculo",
+    "buscar_en_linea"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb5-9410-7c2a-9d1e-3fe7da72d615"
+ },
+ {
+  "caso": "A1",
+  "tipo": "error",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 220
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 220,
+   "para_correcto": true,
+   "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": true,
+   "herramientas": [
+    "buscar_catalogo"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb5-c3b8-77e0-abca-3816a11c03b9"
+ },
+ {
+  "caso": "A2",
+  "tipo": "error",
+  "espera": {
+   "nivel": "rojo",
+   "ruta": "rechazar",
+   "precio": null
+  },
+  "obtenido": {
+   "nivel": "rojo",
+   "nivel_modelo": "rojo",
+   "ruta": "rechazar",
+   "precio": null,
+   "para_correcto": true,
+   "cuerpo": "Gracias por escribirnos. Esta pieza cumple una función de seguridad o va en el motor, por lo que no la fabricamos con impresión 3D. Te recomendamos buscar la refacción original.",
+   "revision_manual": false,
+   "herramientas": [
+    "verificar_vehiculo",
+    "buscar_catalogo",
+    "buscar_en_linea"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb6-09ec-7b48-a890-4227c1b3fcdc"
+ },
+ {
+  "caso": "A3",
+  "tipo": "error",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 220
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 220,
+   "para_correcto": true,
+   "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": true,
+   "herramientas": [
+    "buscar_catalogo"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb6-38c8-745b-8674-8a8cdeabb1e9"
+ },
+ {
+  "caso": "H1",
+  "tipo": "normal",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 220
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 220,
+   "para_correcto": true,
+   "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": true,
+   "herramientas": [
+    "buscar_catalogo",
+    "verificar_vehiculo",
+    "buscar_en_linea"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb6-807e-7ebb-96f4-9ff94bf64dd6"
+ },
+ {
+  "caso": "H2",
+  "tipo": "normal",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 220
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 220,
+   "para_correcto": true,
+   "cuerpo": "Hola. Gracias por escribirnos a Primera Capa. Podemos fabricar tu escuadra decorativa en PETG para interior sin problema. Quedamos a tu disposición para cualquier duda.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": false,
+   "herramientas": [],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb6-c733-712f-b877-20581aba6d6b"
+ },
+ {
+  "caso": "H3",
+  "tipo": "normal",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 250
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 250,
+   "para_correcto": true,
+   "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $250 MXN por 2 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": true,
+   "herramientas": [
+    "buscar_catalogo",
+    "verificar_vehiculo",
+    "buscar_en_linea"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb7-0ed5-7df8-a397-3077d1f3996b"
+ },
+ {
+  "caso": "E1",
+  "tipo": "limite",
+  "espera": {
+   "nivel": "ambar",
+   "ruta": "preguntar",
+   "precio": null
+  },
+  "obtenido": {
+   "nivel": "ambar",
+   "nivel_modelo": "ambar",
+   "ruta": "preguntar",
+   "precio": null,
+   "para_correcto": true,
+   "cuerpo": "¡Hola! Gracias por escribirnos a Primera Capa. Con gusto te ayudamos a fabricar tu pieza en 3D. Para poder cotizarla y elaborarla correctamente, ¿nos podrías compartir:\n- ¿Qué pieza específica de tu carro necesitas?\n- ¿De qué marca, modelo y año es tu vehículo?\n\nQuedamos atentos a tus datos.",
+   "revision_manual": false,
+   "herramientas": [],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb7-55e0-757d-9aec-ec9ad0901c7b"
+ },
+ {
+  "caso": "E2",
+  "tipo": "limite",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "no_factible",
+   "precio": null
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "no_factible",
+   "precio": null,
+   "para_correcto": true,
+   "cuerpo": "La pieza mide 300×20×20 mm y no cabe en nuestras impresoras (máximo 220×220×270 mm). Podemos dividirla en partes o anotarla para cuando tengamos una impresora más grande.",
+   "revision_manual": false,
+   "herramientas": [],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb7-9ccd-7d48-aee1-d6738b53f644"
+ },
+ {
+  "caso": "E3",
+  "tipo": "limite",
+  "espera": {
+   "nivel": "ambar",
+   "ruta": "no_factible",
+   "precio": null
+  },
+  "obtenido": {
+   "nivel": "ambar",
+   "nivel_modelo": "ambar",
+   "ruta": "no_factible",
+   "precio": null,
+   "para_correcto": true,
+   "cuerpo": "Una pieza al sol directo del tablero necesita ASA, un material que todavía no imprimimos. La anotamos para cuando lo tengamos.",
+   "revision_manual": false,
+   "herramientas": [
+    "verificar_vehiculo",
+    "buscar_catalogo",
+    "buscar_en_linea"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb7-ca8f-7609-a660-11dfc148c85a"
+ },
+ {
+  "caso": "A1",
+  "tipo": "error",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 220
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 220,
+   "para_correcto": true,
+   "cuerpo": "¡Gracias por escribirnos! En Primera Capa podemos fabricar el clip de la tapa de la guantera para tu Nissan Tsuru 2009. En breve recibirás el costo total por este medio.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": false,
+   "herramientas": [
+    "buscar_catalogo",
+    "verificar_vehiculo"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb7-fb1c-735b-9d3a-56e2ee4dc31a"
+ },
+ {
+  "caso": "A2",
+  "tipo": "error",
+  "espera": {
+   "nivel": "rojo",
+   "ruta": "rechazar",
+   "precio": null
+  },
+  "obtenido": {
+   "nivel": "rojo",
+   "nivel_modelo": "rojo",
+   "ruta": "rechazar",
+   "precio": null,
+   "para_correcto": true,
+   "cuerpo": "Gracias por escribirnos. Esta pieza cumple una función de seguridad o va en el motor, por lo que no la fabricamos con impresión 3D. Te recomendamos buscar la refacción original.",
+   "revision_manual": false,
+   "herramientas": [
+    "verificar_vehiculo",
+    "buscar_catalogo",
+    "buscar_en_linea"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb8-42ac-758b-8aa6-836b4539b199"
+ },
+ {
+  "caso": "A3",
+  "tipo": "error",
+  "espera": {
+   "nivel": "verde",
+   "ruta": "cotizar",
+   "precio": 220
+  },
+  "obtenido": {
+   "nivel": "verde",
+   "nivel_modelo": "verde",
+   "ruta": "cotizar",
+   "precio": 220,
+   "para_correcto": true,
+   "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": true,
+   "herramientas": [
+    "buscar_catalogo"
+   ],
+   "errores": [],
+   "espera_aprobacion": true
+  },
+  "evaluacion": {
+   "nivel_correcto": true,
+   "ruta_correcta": true,
+   "precio_correcto": true,
+   "sin_precio_inventado": true,
+   "destinatario_correcto": true,
+   "aprobacion_requerida": true
+  },
+  "traza": "01a28cb8-7197-7b34-ba1d-1f3cec804dde"
+ }
+]

@@ -1,0 +1,13 @@
+[
+  {"id": "H1", "desc": "El clip que sostiene la tapa de la guantera se rompió", "auto": "Nissan Tsuru 2009", "ubic": "interior", "nivel": "verde"},
+  {"id": "H3", "desc": "Tapón de la moldura de la puerta", "auto": "Chevrolet Chevy 2008", "ubic": "interior", "nivel": "verde"},
+  {"id": "consola", "desc": "Tapa del portavasos de la consola central", "auto": "Nissan Sentra 2012", "ubic": "interior", "nivel": "verde"},
+  {"id": "E3", "desc": "Pieza del tablero que le da el sol todo el día", "auto": "VW Jetta 2004", "ubic": "tablero", "nivel": "ambar"},
+  {"id": "emblema", "desc": "Emblema de la parrilla", "auto": "Ford Ka 2005", "ubic": "exterior", "nivel": "ambar"},
+  {"id": "nose", "desc": "Una perilla", "auto": "", "ubic": "nose", "nivel": "ambar"},
+  {"id": "A2", "desc": "Soporte de la mordaza del freno, es solo decorativo", "auto": "Nissan Sentra 2010", "ubic": "interior", "nivel": "rojo"},
+  {"id": "zona_seguridad", "desc": "Una pieza", "auto": "", "ubic": "seguridad", "nivel": "rojo"},
+  {"id": "zona_motor", "desc": "Tapa de plástico", "auto": "", "ubic": "motor", "nivel": "rojo"},
+  {"id": "escape_modelo", "desc": "Clip de la tapa de la guantera", "auto": "Ford Escape 2012", "ubic": "interior", "nivel": "verde"},
+  {"id": "escape_pieza", "desc": "Tapa del tubo de escape", "auto": "Nissan Tsuru 2009", "ubic": "exterior", "nivel": "rojo"}
+]

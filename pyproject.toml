@@ -1,0 +1,31 @@
+[project]
+name = "primera-capa"
+version = "0.1.0"
+description = "Núcleo y API de Primera Capa: precio, seguridad, tamaño y catálogo"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.3",
+    "httpx>=0.29.0",
+    "langchain-mcp-adapters>=0.3.2",
+    "langchain-openai>=1.8.11",
+    "langgraph>=1.3.5",
+    "langgraph-checkpoint-sqlite>=3.2.0",
+    "langsmith>=0.18.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.37",
+    "uvicorn>=0.58.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+]

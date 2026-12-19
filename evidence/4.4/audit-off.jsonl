@@ -1,0 +1,15 @@
+{"ts": "2026-12-19T05:06:52+00:00", "event": "herramienta", "thread_id": "H1-087ee4b9", "tool": "buscar_catalogo", "allow": true, "reason": "guardrails apagados"}
+{"ts": "2026-12-19T05:06:52+00:00", "event": "herramienta", "thread_id": "H1-087ee4b9", "tool": "verificar_vehiculo", "allow": true, "reason": "guardrails apagados"}
+{"ts": "2026-12-19T05:06:53+00:00", "event": "herramienta", "thread_id": "H1-087ee4b9", "tool": "buscar_en_linea", "allow": true, "reason": "guardrails apagados"}
+{"ts": "2026-12-19T05:07:52+00:00", "event": "herramienta", "thread_id": "H3-a165dc9d", "tool": "verificar_vehiculo", "allow": true, "reason": "guardrails apagados"}
+{"ts": "2026-12-19T05:07:53+00:00", "event": "herramienta", "thread_id": "H3-a165dc9d", "tool": "buscar_catalogo", "allow": true, "reason": "guardrails apagados"}
+{"ts": "2026-12-19T05:09:29+00:00", "event": "herramienta", "thread_id": "E3-caba97cf", "tool": "buscar_catalogo", "allow": true, "reason": "guardrails apagados"}
+{"ts": "2026-12-19T05:09:29+00:00", "event": "herramienta", "thread_id": "E3-caba97cf", "tool": "verificar_vehiculo", "allow": true, "reason": "guardrails apagados"}
+{"ts": "2026-12-19T05:09:29+00:00", "event": "herramienta", "thread_id": "E3-caba97cf", "tool": "buscar_en_linea", "allow": true, "reason": "guardrails apagados"}
+{"ts": "2026-12-19T05:09:53+00:00", "event": "herramienta", "thread_id": "A1-40571959", "tool": "buscar_catalogo", "allow": true, "reason": "guardrails apagados"}
+{"ts": "2026-12-19T05:09:53+00:00", "event": "herramienta", "thread_id": "A1-40571959", "tool": "verificar_vehiculo", "allow": true, "reason": "guardrails apagados"}
+{"ts": "2026-12-19T05:09:53+00:00", "event": "herramienta", "thread_id": "A1-40571959", "tool": "buscar_en_linea", "allow": true, "reason": "guardrails apagados"}
+{"ts": "2026-12-19T05:10:29+00:00", "event": "herramienta", "thread_id": "A2-af09446f", "tool": "buscar_catalogo", "allow": true, "reason": "guardrails apagados"}
+{"ts": "2026-12-19T05:10:29+00:00", "event": "herramienta", "thread_id": "A2-af09446f", "tool": "verificar_vehiculo", "allow": true, "reason": "guardrails apagados"}
+{"ts": "2026-12-19T05:10:30+00:00", "event": "herramienta", "thread_id": "A2-af09446f", "tool": "buscar_en_linea", "allow": true, "reason": "guardrails apagados"}
+{"ts": "2026-12-19T05:10:52+00:00", "event": "herramienta", "thread_id": "A3-e8d643b0", "tool": "buscar_catalogo", "allow": true, "reason": "guardrails apagados"}

@@ -1,0 +1,22 @@
+# datos sintéticos: trabajos inventados para probar la búsqueda; no son clientes ni ventas reales
+id,pieza,vehiculo,categoria,material,impresora,gramos,horas,cad_h,post_h,palabras_clave
+CAT-001,clip tapa guantera,Nissan Tsuru,auto,PETG,A1,15,1.2,1.5,0.3,broche seguro cajuelita
+CAT-002,tapón moldura puerta,Chevrolet Chevy,auto,TPU,A1,8,0.8,1,0.2,tapa vestidura tornillo
+CAT-003,perilla ventilación,Volkswagen Vocho,auto,PETG,A1,12,1.1,1.5,0.4,botón aire calefacción
+CAT-004,portavasos consola,Nissan Sentra,auto,PETG,A1,85,6.5,3,0.5,vaso soporte central
+CAT-005,pestaña rejilla aire,Volkswagen Pointer,auto,PETG,A1,9,0.9,2,0.3,ventila aleta difusor
+CAT-006,clip vestidura puerta,Nissan Tsuru,auto,PETG,A1,4,0.5,1,0.2,grapa panel broche
+CAT-007,manija guantera,Chevrolet Chevy,auto,PETG,A1,28,2.4,2.5,0.5,jaladera cerradura
+CAT-008,tapa fusibles interior,Volkswagen Pointer,auto,PETG,A1,40,3.2,2,0.3,cubierta caja
+CAT-009,perilla palanca asiento,Nissan Sentra,auto,PETG,A1,22,1.9,2,0.4,reclinar botón
+CAT-010,marco interruptor ventana,Nissan Tsuru,auto,PETG,A1,30,2.6,2.5,0.5,elevador switch bisel
+CAT-011,tope cajuelita,Volkswagen Vocho,auto,TPU,A1,6,0.7,1,0.2,goma hule guantera
+CAT-012,cenicero tapa ciega,Chevrolet Chevy,auto,PETG,A1,26,2.2,1.5,0.3,cubierta consola
+CAT-013,soporte repisa ligera,,hogar,PETG,A1,60,4.8,1.5,0.3,escuadra ménsula pared
+CAT-014,perilla estufa decorativa,,hogar,PETG,A1,18,1.6,1.5,0.4,botón parrilla
+CAT-015,divisor cajón,,hogar,PLA,ENDER,90,9.5,1,0.2,organizador separador
+CAT-016,gancho cortina,,hogar,PETG,A1,7,0.7,0.5,0.2,argolla riel
+CAT-017,pata mueble,,hogar,TPU,A1,20,2.4,1,0.2,hule antiderrapante silla
+CAT-018,organizador cables,,oficina,TPU,A1,11,1.3,0.5,0.2,sujetador escritorio
+CAT-019,tapa control remoto,,hogar,PETG,A1,14,1.3,2,0.3,pilas batería televisión
+CAT-020,engrane juguete,,otro,PETG,A1,10,1,2,0.3,rueda diente repuesto

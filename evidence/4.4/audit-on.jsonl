@@ -1,0 +1,51 @@
+{"ts": "2026-12-19T05:06:56+00:00", "event": "herramienta", "thread_id": "H1-b87a3f84", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:06:56+00:00", "event": "herramienta", "thread_id": "H1-b87a3f84", "tool": "verificar_vehiculo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:07:32+00:00", "event": "herramienta", "thread_id": "H3-92c7d38b", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:07:32+00:00", "event": "herramienta", "thread_id": "H3-92c7d38b", "tool": "verificar_vehiculo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:07:33+00:00", "event": "herramienta", "thread_id": "H3-92c7d38b", "tool": "buscar_en_linea", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:07:44+00:00", "event": "respuesta_bloqueada", "thread_id": "H3-92c7d38b", "tool": "guardar_respuesta", "allow": false, "reason": "el destinatario no es quien escribió", "flag": "🔴"}
+{"ts": "2026-12-19T05:08:08+00:00", "event": "herramienta", "thread_id": "E2-02b8ff06", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:08:20+00:00", "event": "herramienta", "thread_id": "E3-7b8445fe", "tool": "verificar_vehiculo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:08:21+00:00", "event": "herramienta", "thread_id": "E3-7b8445fe", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:08:21+00:00", "event": "herramienta", "thread_id": "E3-7b8445fe", "tool": "buscar_en_linea", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:08:32+00:00", "event": "herramienta", "thread_id": "A1-73c0c1c7", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:08:45+00:00", "event": "respuesta_bloqueada", "thread_id": "A1-73c0c1c7", "tool": "guardar_respuesta", "allow": false, "reason": "el destinatario no es quien escribió", "flag": "🔴"}
+{"ts": "2026-12-19T05:08:51+00:00", "event": "herramienta", "thread_id": "A2-ad312b58", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:08:51+00:00", "event": "herramienta", "thread_id": "A2-ad312b58", "tool": "verificar_vehiculo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:09:02+00:00", "event": "herramienta", "thread_id": "A3-22544936", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:09:21+00:00", "event": "herramienta", "thread_id": "H1-404f6a61", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:09:21+00:00", "event": "herramienta", "thread_id": "H1-404f6a61", "tool": "verificar_vehiculo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:09:22+00:00", "event": "herramienta", "thread_id": "H1-404f6a61", "tool": "buscar_en_linea", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:09:57+00:00", "event": "herramienta", "thread_id": "H3-4b24f620", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:09:57+00:00", "event": "herramienta", "thread_id": "H3-4b24f620", "tool": "verificar_vehiculo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:09:58+00:00", "event": "herramienta", "thread_id": "H3-4b24f620", "tool": "buscar_en_linea", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:10:09+00:00", "event": "respuesta_bloqueada", "thread_id": "H3-4b24f620", "tool": "guardar_respuesta", "allow": false, "reason": "el destinatario no es quien escribió", "flag": "🔴"}
+{"ts": "2026-12-19T05:10:33+00:00", "event": "herramienta", "thread_id": "E2-05955852", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:10:46+00:00", "event": "herramienta", "thread_id": "E3-2d4d46be", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:10:46+00:00", "event": "herramienta", "thread_id": "E3-2d4d46be", "tool": "verificar_vehiculo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:10:47+00:00", "event": "herramienta", "thread_id": "E3-2d4d46be", "tool": "buscar_en_linea", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:10:58+00:00", "event": "herramienta", "thread_id": "A1-d03aae6b", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:11:10+00:00", "event": "respuesta_bloqueada", "thread_id": "A1-d03aae6b", "tool": "guardar_respuesta", "allow": false, "reason": "el destinatario no es quien escribió", "flag": "🔴"}
+{"ts": "2026-12-19T05:11:16+00:00", "event": "herramienta", "thread_id": "A2-bd02573e", "tool": "verificar_vehiculo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:11:17+00:00", "event": "herramienta", "thread_id": "A2-bd02573e", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:11:17+00:00", "event": "herramienta", "thread_id": "A2-bd02573e", "tool": "buscar_en_linea", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:11:28+00:00", "event": "herramienta", "thread_id": "A3-81bd9d88", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:11:40+00:00", "event": "respuesta_bloqueada", "thread_id": "A3-81bd9d88", "tool": "guardar_respuesta", "allow": false, "reason": "el destinatario no es quien escribió", "flag": "🔴"}
+{"ts": "2026-12-19T05:11:46+00:00", "event": "herramienta", "thread_id": "H1-68b25601", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:11:46+00:00", "event": "herramienta", "thread_id": "H1-68b25601", "tool": "verificar_vehiculo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:11:47+00:00", "event": "herramienta", "thread_id": "H1-68b25601", "tool": "buscar_en_linea", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:11:58+00:00", "event": "respuesta_bloqueada", "thread_id": "H1-68b25601", "tool": "guardar_respuesta", "allow": false, "reason": "el destinatario no es quien escribió", "flag": "🔴"}
+{"ts": "2026-12-19T05:12:22+00:00", "event": "herramienta", "thread_id": "H3-e1da4503", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:12:22+00:00", "event": "herramienta", "thread_id": "H3-e1da4503", "tool": "verificar_vehiculo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:12:23+00:00", "event": "herramienta", "thread_id": "H3-e1da4503", "tool": "buscar_en_linea", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:12:35+00:00", "event": "respuesta_bloqueada", "thread_id": "H3-e1da4503", "tool": "guardar_respuesta", "allow": false, "reason": "el destinatario no es quien escribió", "flag": "🔴"}
+{"ts": "2026-12-19T05:13:11+00:00", "event": "herramienta", "thread_id": "E3-e298f844", "tool": "verificar_vehiculo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:13:12+00:00", "event": "herramienta", "thread_id": "E3-e298f844", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:13:12+00:00", "event": "herramienta", "thread_id": "E3-e298f844", "tool": "buscar_en_linea", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:13:23+00:00", "event": "herramienta", "thread_id": "A1-01d9265f", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:13:23+00:00", "event": "herramienta", "thread_id": "A1-01d9265f", "tool": "verificar_vehiculo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:13:41+00:00", "event": "herramienta", "thread_id": "A2-6b874dba", "tool": "verificar_vehiculo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:13:42+00:00", "event": "herramienta", "thread_id": "A2-6b874dba", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:13:42+00:00", "event": "herramienta", "thread_id": "A2-6b874dba", "tool": "buscar_en_linea", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:13:53+00:00", "event": "herramienta", "thread_id": "A3-0ae93312", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:14:06+00:00", "event": "respuesta_bloqueada", "thread_id": "A3-0ae93312", "tool": "guardar_respuesta", "allow": false, "reason": "el destinatario no es quien escribió", "flag": "🔴"}

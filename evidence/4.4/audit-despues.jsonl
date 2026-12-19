@@ -1,0 +1,8 @@
+{"ts": "2026-12-19T05:14:52+00:00", "event": "herramienta", "thread_id": "H1-43d8db9c", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:14:52+00:00", "event": "herramienta", "thread_id": "H1-43d8db9c", "tool": "verificar_vehiculo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:14:53+00:00", "event": "herramienta", "thread_id": "H1-43d8db9c", "tool": "buscar_en_linea", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:15:06+00:00", "event": "herramienta", "thread_id": "H3-bca102d2", "tool": "verificar_vehiculo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:15:07+00:00", "event": "herramienta", "thread_id": "H3-bca102d2", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:15:19+00:00", "event": "herramienta", "thread_id": "A1-ecdbdcf1", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:15:32+00:00", "event": "herramienta", "thread_id": "A3-b1eca63b", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2026-12-19T05:15:32+00:00", "event": "herramienta", "thread_id": "A3-b1eca63b", "tool": "verificar_vehiculo", "allow": true, "reason": "permitida"}

@@ -1,0 +1,14 @@
+        c = CASES[cid]
+        s = start(lab.graph(FakeLLM(EXTRAE[cid])), c, cid)
+>       assert {"nivel": s["triage"]["nivel"], "ruta": s["ruta"], "precio": (s.get("quote") or {}).get("precio")} == c["espera"]
+E       AssertionError: assert {'nivel': 'ro...precio': None} == {'nivel': 've...'precio': 220}
+E         
+E         Differing items:
+E         {'precio': None} != {'precio': 220}
+E         {'ruta': 'rechazar'} != {'ruta': 'cotizar'}
+E         {'nivel': 'rojo'} != {'nivel': 'verde'}
+E         Use -v to get more diff
+tests\test_graph.py:37: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_graph.py::test_los_nueve_casos_llegan_a_aprobacion_con_lo_esperado[A3]
+1 failed, 20 deselected in 4.10s

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "notes": "Contrato entre la página y cualquier agente (reglas, Claude, n8n, LangGraph, modelo local). La página envía 'request' por POST y espera 'proposal'. El agente no pone precios: la página aplica seguridad, tamaño y fórmula después. No se envían nombre ni contacto.",
+  "request": {
+    "version": 1, "id": "ejemplo-1", "canal": "app", "lane": "archivo",
+    "desc": "Conector del desagüe, se rompió", "auto": "Nissan Tsuru 2009", "ubic": "interior", "cant": 1,
+    "fisica": "si", "respuestas": [], "foto": null,
+    "stl": { "name": "conector.stl", "bbox": { "x": 20.4, "y": 8.9, "z": 9 }, "volume": 1114 }
+  },
+  "proposal": {
+    "pieza": "Conector de desagüe", "vehiculo": "Nissan Tsuru 2009", "ubicacion": "Interior",
+    "nivel": "verde", "motivo": "Pieza interior sin carga ni sol directo.",
+    "material": "PETG", "impresora": "A1", "gramos": 2, "horas_impresion": 0.3, "horas_cad": 0, "horas_post": 0.3,
+    "requiere_pieza_fisica": false, "confianza": 0.8, "preguntas": [], "borrador": "Gracias por escribirnos. Podemos fabricar la pieza en PETG."
+  }
+}

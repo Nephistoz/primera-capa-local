@@ -1,0 +1,12 @@
+[
+  {
+    "id": "conector-desague-quemacocos",
+    "name": "Conector de desagüe del quemacocos",
+    "note": "Une la manguera de desagüe del quemacocos. Dinos tu auto y confirmamos si te queda.",
+    "module": "samples/conector-desague-quemacocos.js",
+    "image": "samples/conector-desague-quemacocos.jpg",
+    "ubic": "interior",
+    "bbox": { "x": 20.4, "y": 8.9, "z": 9.0 },
+    "volume": 1114
+  }
+]
