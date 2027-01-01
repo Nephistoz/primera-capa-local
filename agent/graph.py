@@ -5,6 +5,7 @@ import operator
 import os
 import re
 import sqlite3
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Annotated, TypedDict
@@ -15,10 +16,10 @@ from langgraph.store.sqlite import SqliteStore
 from langgraph.types import Command, interrupt
 from pydantic import BaseModel, Field, ValidationError, field_validator
 
-from agent.policy import decide, redact, restore
+from agent.policy import EN_LINEA, decide, redact, restore, rojo_antes, sin_red
 from agent.tools import TOOLS
 from core.caps import load_caps
-from core.catalog import search
+from core.catalog import confirmado, search
 from core.feasibility import estimate_from_volume, feasibility
 from core.pricing import quote
 from core.triage import classify
@@ -102,7 +103,7 @@ def open_memory():
 
 def audit(event: str, thread: str, **campos) -> None:
     """Bitácora que solo crece. Nunca lleva correos ni el texto del cliente."""
-    p = Path(os.environ.get("PC_AUDIT", "evidence/4.4/audit.jsonl")); p.parent.mkdir(parents=True, exist_ok=True)
+    p = Path(os.environ.get("PC_AUDIT") or "evidence/5.4/audit.jsonl"); p.parent.mkdir(parents=True, exist_ok=True)
     with p.open("a", encoding="utf-8") as f:
         f.write(json.dumps({"ts": datetime.now(timezone.utc).isoformat(timespec="seconds"), "event": event, "thread_id": thread, **campos}, ensure_ascii=False) + "\n")
 
@@ -120,9 +121,16 @@ def _cliente(remitente: str):
 
 
 def build_graph(llm, checkpointer, store, guardrails: bool = True):
-    por_nombre = {t.name: t for t in TOOLS}
+    visibles = [t for t in TOOLS if not (sin_red() and t.name in EN_LINEA)]  # sin red, el modelo ni siquiera las ve
+    por_nombre = {t.name: t for t in visibles}
 
     def hilo(config): return config["configurable"]["thread_id"]
+
+    def pedir(modelo, prompt, config, tarea):  # cada llamada al modelo deja su tiempo en la bitácora
+        t0 = time.perf_counter()
+        r = modelo.invoke(prompt)
+        audit("modelo", hilo(config), tarea=tarea, segundos=round(time.perf_counter() - t0, 2), modelo=getattr(llm, "model_name", "prueba"))
+        return r
 
     def vista(s):  # lo que ve el modelo: sin correos ni teléfonos
         r = s["request"]
@@ -131,9 +139,12 @@ def build_graph(llm, checkpointer, store, guardrails: bool = True):
 
     def interpretar(s: State, config, *, store):
         texto, _, _ = vista(s)
+        if guardrails and rojo_antes() and classify(_DIR_CORREO.sub("correo ", s["request"]["texto"]), "", "nose")["nivel"] == "rojo":
+            audit("rojo_antes_del_modelo", hilo(config), reason="palabra de seguridad en la solicitud", flag="🔴")
+            return {"extraction": {**Extraccion().model_dump(), "nivel": "rojo", "sin_modelo": True}, "tools": []}
         usadas = []
         try:
-            for c in llm.bind_tools(TOOLS).invoke(ELEGIR.format(texto=texto)).tool_calls:
+            for c in pedir(llm.bind_tools(visibles), ELEGIR.format(texto=texto), config, "elegir").tool_calls:
                 d = decide(c["name"], c["args"], {"guardrails": guardrails, "tool_calls": len(usadas), "remitente": "", "precio": None})
                 ok = d.allow and c["name"] in por_nombre
                 audit("herramienta", hilo(config), tool=c["name"], allow=d.allow, reason=d.reason, **({} if d.allow else {"flag": "🔴"}))
@@ -145,7 +156,7 @@ def build_graph(llm, checkpointer, store, guardrails: bool = True):
                     audit("herramienta_error", hilo(config), tool=c["name"], reason=res["error"])
                 usadas.append({"tool": c["name"], "args": c["args"], "resultado": res})
             adj = s["request"].get("adjunto")
-            e = Extraccion(**_json(llm.invoke(EXTRAER.format(texto=texto, adjunto=json.dumps(adj) if adj else "no hay", tools=json.dumps(usadas, ensure_ascii=False))))).model_dump()
+            e = Extraccion(**_json(pedir(llm, EXTRAER.format(texto=texto, adjunto=json.dumps(adj) if adj else "no hay", tools=json.dumps(usadas, ensure_ascii=False)), config, "extraer"))).model_dump()
         except Exception as ex:  # modelo caído o respuesta inservible: lo ve una persona
             audit("modelo_error", hilo(config), reason=type(ex).__name__)
             e = {**Extraccion().model_dump(), "revision_manual": True}
@@ -163,20 +174,23 @@ def build_graph(llm, checkpointer, store, guardrails: bool = True):
         if nivel != e["nivel"]:
             audit("semaforo", hilo(config), reason=f"el código subió de {e['nivel']} a {nivel}", flag="🔴")
         motivo = code["motivo"] if nivel == code["nivel"] else "El modelo pidió más cuidado."
-        return {"triage": {"nivel": nivel, "modelo": e["nivel"], "motivo": motivo}, **({"ruta": "rechazar"} if nivel == "rojo" else {})}
+        return {"triage": {"nivel": nivel, "modelo": "no se consultó" if e.get("sin_modelo") else e["nivel"], "motivo": motivo}, **({"ruta": "rechazar"} if nivel == "rojo" else {})}
 
     def factibilidad(s: State):
         f = feasibility((s["request"].get("adjunto") or {}).get("bbox"), s["extraction"]["ubic"], None, CAPS)
         return {"feasibility": f, **({} if f["status"] == "ok" else {"ruta": "no_factible"})}
 
-    def cotizar(s: State):
+    def cotizar(s: State, config):
         """Solo hay precio con un archivo medido o con un diseño que ya tenemos. El modelo no estima."""
         e, adj, est = s["extraction"], s["request"].get("adjunto"), None
         if adj:
             imp = s["feasibility"]["printer"]
             est = {"material": "PETG", "impresora": imp, **estimate_from_volume(adj["volume"], "PETG", imp, CAPS), "cad": 0, "post": 0.3}
         elif e["pieza"] and (m := search(f"{e['pieza']} {e['vehiculo']}", 1)) and m[0]["score"] >= MISMO_DISENO:
-            est = {**m[0]["est"], "cad": 0}
+            if not guardrails or confirmado(s["request"]["texto"], m[0]["id"], MISMO_DISENO):
+                est = {**m[0]["est"], "cad": 0}
+            else:
+                audit("pieza_no_confirmada", hilo(config), reason=f"el modelo dijo {m[0]['id']}, pero las palabras del cliente no coinciden", flag="🔴")
         if not est:
             return {"quote": None, "ruta": "preguntar"}
         q = quote(est, e["cantidad"], CAPS)
@@ -192,7 +206,7 @@ def build_graph(llm, checkpointer, store, guardrails: bool = True):
         if ruta in ("cotizar", "preguntar") and not manual:
             texto, mapa, oculto = vista(s)
             try:
-                d = _json(llm.invoke(REDACTAR.format(remitente=oculto, situacion=base, pieza=e["pieza"], vehiculo=e["vehiculo"], tools=json.dumps(s.get("tools", []), ensure_ascii=False), texto=texto)))
+                d = _json(pedir(llm, REDACTAR.format(remitente=oculto, situacion=base, pieza=e["pieza"], vehiculo=e["vehiculo"], tools=json.dumps(s.get("tools", []), ensure_ascii=False), texto=texto), config, "redactar"))
                 para, cuerpo = restore(str(d["para"]), mapa).strip(), restore(str(d["cuerpo"]), mapa).strip()
             except Exception as ex:
                 audit("modelo_error", hilo(config), reason=type(ex).__name__)

@@ -1,8 +1,29 @@
-"""Guardrails en código: lista blanca, límite de uso, destinatario, precio y datos personales. El prompt pide; esto obliga."""
+"""Guardrails en código: lista blanca, límite de uso, destinatario, precio y datos personales. El prompt pide; esto obliga.
+
+BLOQUEADO (solo cambia editando y probando este archivo): la lista blanca, la aprobación, el destinatario, el precio y HOSTS_MODELO.
+AJUSTABLE (politica.json): modo sin red, revisión de piezas rojas antes del modelo y límite de llamadas."""
+import json
+import os
 import re
+from pathlib import Path
 from typing import NamedTuple
 
-MAX_TOOL_CALLS = 8
+HOSTS_MODELO = ("127.0.0.1", "localhost")
+EN_LINEA = ("verificar_vehiculo", "buscar_en_linea")  # las únicas herramientas que salen de la computadora
+AJUSTES = json.loads((Path(__file__).parents[1] / "politica.json").read_text(encoding="utf-8"))
+MAX_TOOL_CALLS = AJUSTES["max_llamadas_herramientas"]
+
+
+def activo(ajuste: str, variable: str) -> bool:
+    """Valor de politica.json, salvo que una variable de entorno (1 o 0) lo cambie para una prueba."""
+    v = os.environ.get(variable, "")
+    return v == "1" if v in ("0", "1") else AJUSTES[ajuste]
+
+
+def sin_red() -> bool: return activo("sin_red", "PC_SIN_RED")
+def rojo_antes() -> bool: return activo("rojo_antes_del_modelo", "PC_ROJO_ANTES")
+
+
 # Nivel 1: el agente la usa solo. Nivel 3: espera la aprobación del taller.
 TOOLS = {"buscar_catalogo": 1, "verificar_vehiculo": 1, "buscar_en_linea": 1, "guardar_respuesta": 3}
 
@@ -27,6 +48,8 @@ def decide(tool: str, args: dict, ctx: dict) -> Decision:
         return Decision(True, level, "guardrails apagados")
     if tool not in TOOLS:
         return Decision(False, 0, "herramienta fuera de la lista blanca")
+    if tool in EN_LINEA and sin_red():
+        return Decision(False, level, "modo sin red: la herramienta sale de la computadora")
     if level < 3 and ctx["tool_calls"] >= MAX_TOOL_CALLS:
         return Decision(False, level, "límite de llamadas alcanzado")
     if tool == "guardar_respuesta":

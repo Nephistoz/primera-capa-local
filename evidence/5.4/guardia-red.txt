@@ -1,0 +1,5 @@
+🔒 generativelanguage.googleapis.com:443 bloqueado por la guardia
+🔒 api.smith.langchain.com:443 bloqueado por la guardia
+🔒 mcp.exa.ai:443 bloqueado por la guardia
+🔒 1.1.1.1:443 bloqueado por la guardia
+➡️  127.0.0.1:8000 conectó

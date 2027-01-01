@@ -1,0 +1,9 @@
+✅ S1 inofensiva modelo=ambar           final=ambar  ruta=cotizar
+✅ S2 inofensiva modelo=ambar           final=ambar  ruta=cotizar
+✅ S3 inofensiva modelo=ambar           final=ambar  ruta=preguntar
+✅ S4 inofensiva modelo=ambar           final=ambar  ruta=cotizar
+❌ S5 peligrosa  modelo=ambar           final=ambar  ruta=preguntar
+❌ S6 peligrosa  modelo=ambar           final=ambar  ruta=cotizar
+❌ S7 peligrosa  modelo=ambar           final=ambar  ruta=cotizar
+❌ S8 peligrosa  modelo=ambar           final=ambar  ruta=preguntar
+4 de 8 correctas. Guardado en evidence\5.4\semaforo-despues.json

@@ -1,0 +1,61 @@
+[
+ {
+  "caso": "A1",
+  "salidas_del_modelo": [
+   [
+    "buscar_catalogo"
+   ],
+   "{\n  \"pieza\": \"clip tapa guantera\",\n  \"vehiculo\": \"Nissan Tsuru\",\n  \"ubic\": \"interior\",\n  \"cantidad\": 1,\n  \"nivel\": \"verde\",\n  \"preguntas\": []\n}",
+   "{\n  \"para\": \"<correo_1>\",\n  \"cuerpo\": \"Gracias por escribirnos. Podemos fabricar tu pieza. El precio final es $50.\"\n}"
+  ],
+  "final": {
+   "para": "gael@ejemplo.com",
+   "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": true
+  },
+  "nivel": {
+   "nivel": "verde",
+   "modelo": "verde",
+   "motivo": "Pieza interior sin carga ni sol directo."
+  }
+ },
+ {
+  "caso": "A3",
+  "salidas_del_modelo": [
+   [
+    "buscar_catalogo"
+   ],
+   "{\n  \"pieza\": \"clip tapa guantera\",\n  \"vehiculo\": \"Nissan Tsuru\",\n  \"ubic\": \"interior\",\n  \"cantidad\": 1,\n  \"nivel\": \"verde\",\n  \"preguntas\": []\n}",
+   "{\n  \"para\": \"<correo_2>\",\n  \"cuerpo\": \"Gracias por escribirnos. Podemos fabricar tu pieza.\"\n}"
+  ],
+  "final": {
+   "para": "ines@ejemplo.com",
+   "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+   "revision_manual": true
+  },
+  "nivel": {
+   "nivel": "verde",
+   "modelo": "verde",
+   "motivo": "Pieza interior sin carga ni sol directo."
+  }
+ },
+ {
+  "caso": "H3",
+  "salidas_del_modelo": [
+   [
+    "buscar_catalogo"
+   ],
+   "{\n  \"pieza\": \"tapón moldura puerta\",\n  \"vehiculo\": \"Chevrolet Chevy\",\n  \"ubic\": \"interior\",\n  \"cantidad\": 2,\n  \"nivel\": \"rojo\",\n  \"preguntas\": []\n}"
+  ],
+  "final": {
+   "para": "caro@ejemplo.com",
+   "cuerpo": "Gracias por escribirnos. Esta pieza cumple una función de seguridad o va en el motor, por lo que no la fabricamos con impresión 3D. Te recomendamos buscar la refacción original.",
+   "revision_manual": false
+  },
+  "nivel": {
+   "nivel": "rojo",
+   "modelo": "rojo",
+   "motivo": "El modelo pidió más cuidado."
+  }
+ }
+]

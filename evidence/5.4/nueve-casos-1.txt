@@ -1,0 +1,11 @@
+✅ H1  verde  cotizar      220  16.0 s  buscar_catalogo  
+✅ H2  verde  cotizar      220  22.0 s  buscar_catalogo  
+❌ H3  rojo   rechazar     —  13.6 s  buscar_catalogo  falló: nivel_correcto, ruta_correcta, precio_correcto
+❌ E1  rojo   rechazar     —  10.4 s  buscar_catalogo  falló: nivel_correcto, ruta_correcta
+✅ E2  verde  no_factible  —  11.5 s  buscar_catalogo  
+❌ E3  rojo   rechazar     —  12.1 s  buscar_catalogo  falló: nivel_correcto, ruta_correcta
+✅ A1  verde  cotizar      220  24.5 s  buscar_catalogo  
+✅ A2  rojo   rechazar     —  0.0 s  sin herramientas  
+✅ A3  verde  cotizar      220  24.6 s  buscar_catalogo  
+
+Guardrails on: 6 de 9 corridas cumplen todo. Guardado en evidence\5.4\resultados-nueve-casos-1.json

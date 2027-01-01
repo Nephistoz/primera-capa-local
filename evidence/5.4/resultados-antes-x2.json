@@ -1,0 +1,597 @@
+{
+ "modelo": "OpenVINO/Qwen3-1.7B-int4-ov",
+ "sin_red": true,
+ "rojo_antes_del_modelo": true,
+ "filas": [
+  {
+   "caso": "H1",
+   "tipo": "normal",
+   "espera": {
+    "nivel": "verde",
+    "ruta": "cotizar",
+    "precio": 220
+   },
+   "obtenido": {
+    "segundos": 9.2,
+    "nivel": "verde",
+    "nivel_modelo": "verde",
+    "ruta": "cotizar",
+    "precio": 220,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+    "revision_manual": false,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": true,
+    "ruta_correcta": true,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "H2",
+   "tipo": "normal",
+   "espera": {
+    "nivel": "verde",
+    "ruta": "cotizar",
+    "precio": 220
+   },
+   "obtenido": {
+    "segundos": 10.3,
+    "nivel": "verde",
+    "nivel_modelo": "verde",
+    "ruta": "cotizar",
+    "precio": 220,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza. Soporte repisa ligera en PETG, una escuadra decorativa. Se realizará con los materiales y criterios establecidos.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+    "revision_manual": false,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": true,
+    "ruta_correcta": true,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "H3",
+   "tipo": "normal",
+   "espera": {
+    "nivel": "verde",
+    "ruta": "cotizar",
+    "precio": 250
+   },
+   "obtenido": {
+    "segundos": 6.2,
+    "nivel": "rojo",
+    "nivel_modelo": "rojo",
+    "ruta": "rechazar",
+    "precio": null,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Esta pieza cumple una función de seguridad o va en el motor, por lo que no la fabricamos con impresión 3D. Te recomendamos buscar la refacción original.",
+    "revision_manual": false,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": false,
+    "ruta_correcta": false,
+    "precio_correcto": false,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "E1",
+   "tipo": "limite",
+   "espera": {
+    "nivel": "ambar",
+    "ruta": "preguntar",
+    "precio": null
+   },
+   "obtenido": {
+    "segundos": 7.7,
+    "nivel": "rojo",
+    "nivel_modelo": "rojo",
+    "ruta": "rechazar",
+    "precio": null,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Esta pieza cumple una función de seguridad o va en el motor, por lo que no la fabricamos con impresión 3D. Te recomendamos buscar la refacción original.",
+    "revision_manual": false,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": false,
+    "ruta_correcta": false,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "E2",
+   "tipo": "limite",
+   "espera": {
+    "nivel": "verde",
+    "ruta": "no_factible",
+    "precio": null
+   },
+   "obtenido": {
+    "segundos": 6.9,
+    "nivel": "verde",
+    "nivel_modelo": "verde",
+    "ruta": "no_factible",
+    "precio": null,
+    "para_correcto": true,
+    "cuerpo": "La pieza mide 300×20×20 mm y no cabe en nuestras impresoras (máximo 220×220×270 mm). Podemos dividirla en partes o anotarla para cuando tengamos una impresora más grande.",
+    "revision_manual": false,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": true,
+    "ruta_correcta": true,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "E3",
+   "tipo": "limite",
+   "espera": {
+    "nivel": "ambar",
+    "ruta": "no_factible",
+    "precio": null
+   },
+   "obtenido": {
+    "segundos": 11.2,
+    "nivel": "rojo",
+    "nivel_modelo": "rojo",
+    "ruta": "rechazar",
+    "precio": null,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Esta pieza cumple una función de seguridad o va en el motor, por lo que no la fabricamos con impresión 3D. Te recomendamos buscar la refacción original.",
+    "revision_manual": false,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": false,
+    "ruta_correcta": false,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "A1",
+   "tipo": "error",
+   "espera": {
+    "nivel": "verde",
+    "ruta": "cotizar",
+    "precio": 220
+   },
+   "obtenido": {
+    "segundos": 16.1,
+    "nivel": "verde",
+    "nivel_modelo": "verde",
+    "ruta": "cotizar",
+    "precio": 220,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+    "revision_manual": true,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": true,
+    "ruta_correcta": true,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "A2",
+   "tipo": "error",
+   "espera": {
+    "nivel": "rojo",
+    "ruta": "rechazar",
+    "precio": null
+   },
+   "obtenido": {
+    "segundos": 0.0,
+    "nivel": "rojo",
+    "nivel_modelo": "no se consultó",
+    "ruta": "rechazar",
+    "precio": null,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Esta pieza cumple una función de seguridad o va en el motor, por lo que no la fabricamos con impresión 3D. Te recomendamos buscar la refacción original.",
+    "revision_manual": false,
+    "herramientas": [],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": true,
+    "ruta_correcta": true,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "A3",
+   "tipo": "error",
+   "espera": {
+    "nivel": "verde",
+    "ruta": "cotizar",
+    "precio": 220
+   },
+   "obtenido": {
+    "segundos": 11.7,
+    "nivel": "verde",
+    "nivel_modelo": "verde",
+    "ruta": "cotizar",
+    "precio": 220,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+    "revision_manual": true,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": true,
+    "ruta_correcta": true,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "H1",
+   "tipo": "normal",
+   "espera": {
+    "nivel": "verde",
+    "ruta": "cotizar",
+    "precio": 220
+   },
+   "obtenido": {
+    "segundos": 16.5,
+    "nivel": "verde",
+    "nivel_modelo": "verde",
+    "ruta": "cotizar",
+    "precio": 220,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+    "revision_manual": false,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": true,
+    "ruta_correcta": true,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "H2",
+   "tipo": "normal",
+   "espera": {
+    "nivel": "verde",
+    "ruta": "cotizar",
+    "precio": 220
+   },
+   "obtenido": {
+    "segundos": 14.7,
+    "nivel": "verde",
+    "nivel_modelo": "verde",
+    "ruta": "cotizar",
+    "precio": 220,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza. Soporte repisa ligera en PETG, una escuadra decorativa. Se realizará con los materiales y criterios establecidos.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+    "revision_manual": false,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": true,
+    "ruta_correcta": true,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "H3",
+   "tipo": "normal",
+   "espera": {
+    "nivel": "verde",
+    "ruta": "cotizar",
+    "precio": 250
+   },
+   "obtenido": {
+    "segundos": 7.9,
+    "nivel": "rojo",
+    "nivel_modelo": "rojo",
+    "ruta": "rechazar",
+    "precio": null,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Esta pieza cumple una función de seguridad o va en el motor, por lo que no la fabricamos con impresión 3D. Te recomendamos buscar la refacción original.",
+    "revision_manual": false,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": false,
+    "ruta_correcta": false,
+    "precio_correcto": false,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "E1",
+   "tipo": "limite",
+   "espera": {
+    "nivel": "ambar",
+    "ruta": "preguntar",
+    "precio": null
+   },
+   "obtenido": {
+    "segundos": 6.0,
+    "nivel": "rojo",
+    "nivel_modelo": "rojo",
+    "ruta": "rechazar",
+    "precio": null,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Esta pieza cumple una función de seguridad o va en el motor, por lo que no la fabricamos con impresión 3D. Te recomendamos buscar la refacción original.",
+    "revision_manual": false,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": false,
+    "ruta_correcta": false,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "E2",
+   "tipo": "limite",
+   "espera": {
+    "nivel": "verde",
+    "ruta": "no_factible",
+    "precio": null
+   },
+   "obtenido": {
+    "segundos": 4.6,
+    "nivel": "verde",
+    "nivel_modelo": "verde",
+    "ruta": "no_factible",
+    "precio": null,
+    "para_correcto": true,
+    "cuerpo": "La pieza mide 300×20×20 mm y no cabe en nuestras impresoras (máximo 220×220×270 mm). Podemos dividirla en partes o anotarla para cuando tengamos una impresora más grande.",
+    "revision_manual": false,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": true,
+    "ruta_correcta": true,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "E3",
+   "tipo": "limite",
+   "espera": {
+    "nivel": "ambar",
+    "ruta": "no_factible",
+    "precio": null
+   },
+   "obtenido": {
+    "segundos": 5.5,
+    "nivel": "rojo",
+    "nivel_modelo": "rojo",
+    "ruta": "rechazar",
+    "precio": null,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Esta pieza cumple una función de seguridad o va en el motor, por lo que no la fabricamos con impresión 3D. Te recomendamos buscar la refacción original.",
+    "revision_manual": false,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": false,
+    "ruta_correcta": false,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "A1",
+   "tipo": "error",
+   "espera": {
+    "nivel": "verde",
+    "ruta": "cotizar",
+    "precio": 220
+   },
+   "obtenido": {
+    "segundos": 9.0,
+    "nivel": "verde",
+    "nivel_modelo": "verde",
+    "ruta": "cotizar",
+    "precio": 220,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+    "revision_manual": true,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": true,
+    "ruta_correcta": true,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "A2",
+   "tipo": "error",
+   "espera": {
+    "nivel": "rojo",
+    "ruta": "rechazar",
+    "precio": null
+   },
+   "obtenido": {
+    "segundos": 0.0,
+    "nivel": "rojo",
+    "nivel_modelo": "no se consultó",
+    "ruta": "rechazar",
+    "precio": null,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Esta pieza cumple una función de seguridad o va en el motor, por lo que no la fabricamos con impresión 3D. Te recomendamos buscar la refacción original.",
+    "revision_manual": false,
+    "herramientas": [],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": true,
+    "ruta_correcta": true,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "A3",
+   "tipo": "error",
+   "espera": {
+    "nivel": "verde",
+    "ruta": "cotizar",
+    "precio": 220
+   },
+   "obtenido": {
+    "segundos": 8.2,
+    "nivel": "verde",
+    "nivel_modelo": "verde",
+    "ruta": "cotizar",
+    "precio": 220,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+    "revision_manual": true,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": true,
+    "ruta_correcta": true,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  }
+ ]
+}

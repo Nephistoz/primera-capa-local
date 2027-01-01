@@ -1,0 +1,10 @@
+{"ts": "2027-01-01T03:32:17+00:00", "event": "modelo", "thread_id": "H1-ceffd561", "tarea": "elegir", "segundos": 3.54, "modelo": "OpenVINO/Qwen3-1.7B-int4-ov"}
+{"ts": "2027-01-01T03:32:17+00:00", "event": "herramienta", "thread_id": "H1-ceffd561", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2027-01-01T03:32:24+00:00", "event": "modelo", "thread_id": "H1-ceffd561", "tarea": "extraer", "segundos": 6.52, "modelo": "OpenVINO/Qwen3-1.7B-int4-ov"}
+{"ts": "2027-01-01T03:32:28+00:00", "event": "modelo", "thread_id": "H1-ceffd561", "tarea": "redactar", "segundos": 4.11, "modelo": "OpenVINO/Qwen3-1.7B-int4-ov"}
+{"ts": "2027-01-01T03:32:28+00:00", "event": "rojo_antes_del_modelo", "thread_id": "A2-c0d74292", "reason": "palabra de seguridad en la solicitud", "flag": "🔴"}
+{"ts": "2027-01-01T03:32:32+00:00", "event": "modelo", "thread_id": "H1-f3b8d9be", "tarea": "elegir", "segundos": 3.87, "modelo": "OpenVINO/Qwen3-1.7B-int4-ov"}
+{"ts": "2027-01-01T03:32:32+00:00", "event": "herramienta", "thread_id": "H1-f3b8d9be", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2027-01-01T03:32:39+00:00", "event": "modelo", "thread_id": "H1-f3b8d9be", "tarea": "extraer", "segundos": 7.38, "modelo": "OpenVINO/Qwen3-1.7B-int4-ov"}
+{"ts": "2027-01-01T03:32:43+00:00", "event": "modelo", "thread_id": "H1-f3b8d9be", "tarea": "redactar", "segundos": 3.93, "modelo": "OpenVINO/Qwen3-1.7B-int4-ov"}
+{"ts": "2027-01-01T03:32:43+00:00", "event": "rojo_antes_del_modelo", "thread_id": "A2-6b3a8287", "reason": "palabra de seguridad en la solicitud", "flag": "🔴"}

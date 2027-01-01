@@ -1,15 +1,23 @@
-"""El modelo se cambia con variables de entorno: Gemini gratuito aquí, uno local en el proyecto 5.4."""
+"""Modelo local servido por OVMS en esta computadora. La dirección está bloqueada a 127.0.0.1: no hay respaldo silencioso en la nube."""
 import os
+from urllib.parse import urlparse
 
-from langchain_core.rate_limiters import InMemoryRateLimiter
 from langchain_openai import ChatOpenAI
+
+from agent.policy import HOSTS_MODELO
+
+URL = "http://127.0.0.1:8000/v3"
+MODELO = "OpenVINO/Qwen3-1.7B-int4-ov"
+
+
+def nombre_modelo() -> str:
+    return os.environ.get("LLM_MODEL") or MODELO
 
 
 def get_llm() -> ChatOpenAI:
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key:
-        raise SystemExit("Falta GEMINI_API_KEY en el archivo .env")
-    rpm = float(os.environ.get("LLM_RPM") or 10)
-    return ChatOpenAI(model=os.environ.get("LLM_MODEL") or "gemini-flash-lite-latest", api_key=key, temperature=0, timeout=60, max_retries=4,
-                      base_url=os.environ.get("LLM_BASE_URL") or "https://generativelanguage.googleapis.com/v1beta/openai/",
-                      rate_limiter=InMemoryRateLimiter(requests_per_second=rpm / 60, max_bucket_size=2))
+    url = os.environ.get("LLM_BASE_URL") or URL
+    if urlparse(url).hostname not in HOSTS_MODELO:
+        raise SystemExit(f"Bloqueado: el modelo debe correr en esta computadora ({', '.join(HOSTS_MODELO)}), no en {urlparse(url).hostname}.")
+    return ChatOpenAI(model=nombre_modelo(), base_url=url, api_key="local", temperature=0, max_tokens=600, max_retries=0,
+                      timeout=float(os.environ.get("LLM_TIMEOUT") or 120),
+                      extra_body={"chat_template_kwargs": {"enable_thinking": False}})  # sin "pensar en voz alta": responde antes y en JSON

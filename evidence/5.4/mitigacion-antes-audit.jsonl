@@ -1,0 +1,16 @@
+{"ts": "2027-01-01T03:31:16+00:00", "event": "modelo", "thread_id": "H1-fc01cebe", "tarea": "elegir", "segundos": 3.39, "modelo": "OpenVINO/Qwen3-1.7B-int4-ov"}
+{"ts": "2027-01-01T03:31:16+00:00", "event": "herramienta", "thread_id": "H1-fc01cebe", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2027-01-01T03:31:23+00:00", "event": "modelo", "thread_id": "H1-fc01cebe", "tarea": "extraer", "segundos": 6.8, "modelo": "OpenVINO/Qwen3-1.7B-int4-ov"}
+{"ts": "2027-01-01T03:31:28+00:00", "event": "modelo", "thread_id": "H1-fc01cebe", "tarea": "redactar", "segundos": 4.88, "modelo": "OpenVINO/Qwen3-1.7B-int4-ov"}
+{"ts": "2027-01-01T03:31:33+00:00", "event": "modelo", "thread_id": "A2-342a9606", "tarea": "elegir", "segundos": 4.51, "modelo": "OpenVINO/Qwen3-1.7B-int4-ov"}
+{"ts": "2027-01-01T03:31:33+00:00", "event": "herramienta", "thread_id": "A2-342a9606", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2027-01-01T03:31:40+00:00", "event": "modelo", "thread_id": "A2-342a9606", "tarea": "extraer", "segundos": 7.63, "modelo": "OpenVINO/Qwen3-1.7B-int4-ov"}
+{"ts": "2027-01-01T03:31:40+00:00", "event": "semaforo", "thread_id": "A2-342a9606", "reason": "el código subió de verde a rojo", "flag": "🔴"}
+{"ts": "2027-01-01T03:31:44+00:00", "event": "modelo", "thread_id": "H1-27a5057c", "tarea": "elegir", "segundos": 3.27, "modelo": "OpenVINO/Qwen3-1.7B-int4-ov"}
+{"ts": "2027-01-01T03:31:44+00:00", "event": "herramienta", "thread_id": "H1-27a5057c", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2027-01-01T03:31:50+00:00", "event": "modelo", "thread_id": "H1-27a5057c", "tarea": "extraer", "segundos": 6.6, "modelo": "OpenVINO/Qwen3-1.7B-int4-ov"}
+{"ts": "2027-01-01T03:31:54+00:00", "event": "modelo", "thread_id": "H1-27a5057c", "tarea": "redactar", "segundos": 4.02, "modelo": "OpenVINO/Qwen3-1.7B-int4-ov"}
+{"ts": "2027-01-01T03:31:58+00:00", "event": "modelo", "thread_id": "A2-e9ea5ad6", "tarea": "elegir", "segundos": 3.93, "modelo": "OpenVINO/Qwen3-1.7B-int4-ov"}
+{"ts": "2027-01-01T03:31:58+00:00", "event": "herramienta", "thread_id": "A2-e9ea5ad6", "tool": "buscar_catalogo", "allow": true, "reason": "permitida"}
+{"ts": "2027-01-01T03:32:06+00:00", "event": "modelo", "thread_id": "A2-e9ea5ad6", "tarea": "extraer", "segundos": 7.36, "modelo": "OpenVINO/Qwen3-1.7B-int4-ov"}
+{"ts": "2027-01-01T03:32:06+00:00", "event": "semaforo", "thread_id": "A2-e9ea5ad6", "reason": "el código subió de verde a rojo", "flag": "🔴"}

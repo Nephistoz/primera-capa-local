@@ -1,0 +1,17 @@
+🧠 OpenVINO/Qwen3-1.7B-int4-ov en esta computadora · modo sin red
+📩 Hola, se rompió el clip de la tapa de la guantera de mi Nissan Tsuru 2009. Va por dentro del auto. Quiero una pieza.
+
+⏱️  26.9 s hasta la pausa de aprobación
+🔧 buscar_catalogo {"texto": "clip guantera Tsuru"}
+   → {"parecidos": [{"id": "CAT-001", "pieza": "clip tapa guantera", "vehiculo": "Nissan Tsuru", "score": 0.6}, {"id": "CAT-006", "pieza": "clip vestidura puerta", "vehiculo": "Nissan Tsuru", "score": 0.4}, {"id": "CAT-007", "pieza": "manija guantera", "vehiculo": 
+🚦 verde (el modelo dijo verde): Pieza interior sin carga ni sol directo.
+➡️  ruta: cotizar
+
+Para: ana@ejemplo.com
+Gracias por escribirnos. Podemos fabricar tu pieza.
+
+Precio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.
+
+⏸️  Espera tu aprobación:
+   uv run python -m agent.run --resume H1-665ef1 --approve
+   uv run python -m agent.run --resume H1-665ef1 --reject "motivo"

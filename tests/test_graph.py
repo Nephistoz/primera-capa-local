@@ -21,7 +21,7 @@ EXTRAE = {
 
 @pytest.fixture
 def lab(tmp_path, monkeypatch):
-    monkeypatch.setenv("PC_STATE", str(tmp_path / "state")); monkeypatch.setenv("PC_OUT", str(tmp_path / "salidas")); monkeypatch.setenv("PC_AUDIT", str(tmp_path / "audit.jsonl"))
+    monkeypatch.setenv("PC_STATE", str(tmp_path / "state")); monkeypatch.setenv("PC_OUT", str(tmp_path / "salidas")); monkeypatch.setenv("PC_AUDIT", str(tmp_path / "audit.jsonl")); monkeypatch.setenv("PC_SIN_RED", "0"); monkeypatch.setenv("PC_ROJO_ANTES", "0")
 
     class Lab:
         audit = property(lambda s: [json.loads(x) for x in (tmp_path / "audit.jsonl").read_text(encoding="utf-8").splitlines()])

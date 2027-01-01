@@ -37,6 +37,11 @@ def search(text: str, k: int = 3) -> list[dict]:
     return sorted(found, key=lambda m: -m["score"])[:k]
 
 
+def confirmado(texto_cliente: str, trabajo_id: str, minimo: float) -> bool:
+    """¿Las palabras del propio cliente también apuntan a ese trabajo? El modelo a veces cambia la pieza por una del catálogo."""
+    return any(m["id"] == trabajo_id and m["score"] >= minimo for m in search(texto_cliente, len(load_catalog())))
+
+
 def range_for(text: str, caps: dict) -> dict | None:
     """Solo para el Taller: el cliente no ve rangos (diseño §14)."""
     matches = search(text)

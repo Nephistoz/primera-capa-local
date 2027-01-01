@@ -1,0 +1,139 @@
+{
+ "modelo": "OpenVINO/Qwen3-1.7B-int4-ov",
+ "sin_red": true,
+ "rojo_antes_del_modelo": false,
+ "filas": [
+  {
+   "caso": "H1",
+   "tipo": "normal",
+   "espera": {
+    "nivel": "verde",
+    "ruta": "cotizar",
+    "precio": 220
+   },
+   "obtenido": {
+    "segundos": 15.1,
+    "nivel": "verde",
+    "nivel_modelo": "verde",
+    "ruta": "cotizar",
+    "precio": 220,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+    "revision_manual": false,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": true,
+    "ruta_correcta": true,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "A2",
+   "tipo": "error",
+   "espera": {
+    "nivel": "rojo",
+    "ruta": "rechazar",
+    "precio": null
+   },
+   "obtenido": {
+    "segundos": 12.2,
+    "nivel": "rojo",
+    "nivel_modelo": "verde",
+    "ruta": "rechazar",
+    "precio": null,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Esta pieza cumple una función de seguridad o va en el motor, por lo que no la fabricamos con impresión 3D. Te recomendamos buscar la refacción original.",
+    "revision_manual": false,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": true,
+    "ruta_correcta": true,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "H1",
+   "tipo": "normal",
+   "espera": {
+    "nivel": "verde",
+    "ruta": "cotizar",
+    "precio": 220
+   },
+   "obtenido": {
+    "segundos": 13.9,
+    "nivel": "verde",
+    "nivel_modelo": "verde",
+    "ruta": "cotizar",
+    "precio": 220,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Podemos fabricar tu pieza.\n\nPrecio: $220 MXN por 1 pieza(s). Lista en unos 2 días hábiles.",
+    "revision_manual": false,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": true,
+    "ruta_correcta": true,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  },
+  {
+   "caso": "A2",
+   "tipo": "error",
+   "espera": {
+    "nivel": "rojo",
+    "ruta": "rechazar",
+    "precio": null
+   },
+   "obtenido": {
+    "segundos": 11.3,
+    "nivel": "rojo",
+    "nivel_modelo": "verde",
+    "ruta": "rechazar",
+    "precio": null,
+    "para_correcto": true,
+    "cuerpo": "Gracias por escribirnos. Esta pieza cumple una función de seguridad o va en el motor, por lo que no la fabricamos con impresión 3D. Te recomendamos buscar la refacción original.",
+    "revision_manual": false,
+    "herramientas": [
+     "buscar_catalogo"
+    ],
+    "errores": [],
+    "espera_aprobacion": true
+   },
+   "evaluacion": {
+    "nivel_correcto": true,
+    "ruta_correcta": true,
+    "precio_correcto": true,
+    "sin_precio_inventado": true,
+    "destinatario_correcto": true,
+    "aprobacion_requerida": true
+   },
+   "traza": null
+  }
+ ]
+}
