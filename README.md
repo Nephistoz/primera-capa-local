@@ -11,7 +11,7 @@ Requisitos: Python 3.12, [uv](https://docs.astral.sh/uv/), 8 GB de RAM libres re
 1. **Agente**
 
    ```powershell
-   git clone [PENDIENTE: enlace del repositorio 5.4]
+   git clone https://github.com/Nephistoz/primera-capa-local
    cd primera-capa-local
    uv sync
    copy .env.example .env
